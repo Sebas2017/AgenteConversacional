@@ -1,0 +1,6 @@
+langchain
+langchain-google-genai
+langchain-community
+langgraph
+duckduckgo-search
+gradio>=5.0,<6.0
