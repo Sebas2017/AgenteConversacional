@@ -89,15 +89,17 @@ La aplicación está disponible en HuggingFace Spaces:
 ---
 
 ## Capturas de pantalla
+### Ejemplo de la función de chat con Gemini
+<img width="1095" height="743" alt="image" src="https://github.com/user-attachments/assets/2f5e7383-5ed9-47da-a2e2-d6d31cda3039" />
+
+### Ejemplo de la calculadora funcionando
+<img width="1471" height="899" alt="image" src="https://github.com/user-attachments/assets/8c739f50-e527-4574-939b-7ab567cef206" />
+
+### Captura de Codigo de la calculadora
+<img width="884" height="258" alt="image" src="https://github.com/user-attachments/assets/1a6c5173-2548-4f28-87b0-b015d0d03ec7" />
 
 ### Ejemplo: búsqueda web en tiempo real
 <img width="1915" height="998" alt="image" src="https://github.com/user-attachments/assets/465b9397-ca82-4fe5-8cd4-dcd460043675" />
-
-
-### Ejemplo: calculadora matemática
-![Calculadora matemática](screenshots/calculator.png)
-
-> Para agregar capturas: crea una carpeta `screenshots/` en el repositorio y sube las imágenes con esos nombres, o actualiza las rutas según tus archivos.
 
 ---
 
