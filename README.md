@@ -90,11 +90,9 @@ La aplicación está disponible en HuggingFace Spaces:
 
 ## Capturas de pantalla
 
-### Interfaz principal
-![Interfaz principal del Gemini Agent](screenshots/main_ui.png)
-
 ### Ejemplo: búsqueda web en tiempo real
-![Búsqueda web en tiempo real](screenshots/web_search.png)
+<img width="1915" height="998" alt="image" src="https://github.com/user-attachments/assets/465b9397-ca82-4fe5-8cd4-dcd460043675" />
+
 
 ### Ejemplo: calculadora matemática
 ![Calculadora matemática](screenshots/calculator.png)
