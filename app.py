@@ -117,7 +117,8 @@ def main() -> None:
 
     def respond(message, history):
         reply = agent.chat(message)
-        history.append([message, reply])
+        history.append({"role": "user", "content": message})
+        history.append({"role": "assistant", "content": reply})
         return "", history
 
     header_html = '<div id="header-box"><h1>⚡ Gemini Agent</h1><p>Asistente con bùsqueda web y calculadora</p></div>'
@@ -129,9 +130,9 @@ def main() -> None:
         "¹Cuántos habitantes tiene Japón?"
     ]
 
-    with gr.Blocks(css=CUSTOM_CSS, title="⚡ Gemini Agent") as demo:
+    with gr.Blocks(title="⚡ Gemini Agent") as demo:
         gr.HTML(header_html)
-        chatbot = gr.Chatbot(elem_id="chatbox", bubble_full_width=False, show_label=False)
+        chatbot = gr.Chatbot(elem_id="chatbox", show_label=False)
         with gr.Row():
             msg_input = gr.Textbox(placeholder="Escribe algo...", scale=5, show_label=False)
             send_btn = gr.Button("Enviar ➤", elem_id="send-btn", scale=1)
@@ -144,7 +145,7 @@ def main() -> None:
         msg_input.submit(respond, [msg_input, chatbot], [msg_input, chatbot])
         send_btn.click(respond, [msg_input, chatbot], [msg_input, chatbot])
 
-    demo.launch(share=True)
+    demo.launch(server_name="0.0.0.0", server_port=7860, css=CUSTOM_CSS)
 
 if __name__ == "__main__":
     main()
